@@ -415,7 +415,7 @@ $employee = $result->fetch_assoc();
                 useCORS: true
             }).then(canvas => {
                 const link = document.createElement('a');
-                link.download = 'Microsoft_ID_<?= htmlspecialchars($employee['employee_id']) ?>.png';
+                link.download = 'Google_ID_<?= htmlspecialchars($employee['employee_id']) ?>.png';
                 link.href = canvas.toDataURL('image/png', 1.0);
                 link.click();
             });
