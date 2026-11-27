@@ -25,6 +25,7 @@ $employee = $result->fetch_assoc();
 <!-- <!DOCTYPE html>
 <html>
 <head>
+
     <title>Employee ID Card - <?= htmlspecialchars($employee['full_name']) ?></title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.rawgit.com/davidshimjs/qrcodejs/gh-pages/qrcode.min.js"></script>
