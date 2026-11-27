@@ -140,7 +140,7 @@ $employee = $result->fetch_assoc();
         }
     </script>
 </body>
-</html> -->
+</html>
 
 <?php
 // [Previous PHP code remains the same until the HTML section]
