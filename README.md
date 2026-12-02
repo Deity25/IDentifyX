@@ -1,4 +1,4 @@
-![Uploading Screenshot 2025-08-16 at 8.29.58 PM.png…]()
+Add the logo of compnay ![Uploading Screenshot 2025-08-16 at 8.29.58 PM.png…]()
 
 Just An Project For Hands On Skills
 # IDentifyX - Smart Employee ID Card System
